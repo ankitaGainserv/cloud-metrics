@@ -24,7 +24,7 @@
         s.src = "https://assets.gainserv.in/wrapper.dev.min.js";
         var t = z.getElementsByTagName("script")[0];
         t.parentNode.insertBefore(s, t);
-      })(window, document, "ZF1Z7UQ1ZR");
+      })(window, document, "IT1G4AI0UD");
     </script>
     <!-- End of Uzera Code Snippet -->
     <style>
@@ -1306,7 +1306,194 @@
             </div>
           </div>
 
-          <!-- 9. Funnel -->
+          <!-- 9. Dynamic Click Labels (element_id testing) -->
+          <div class="test-panel">
+            <div class="panel-header">
+              <h3>&#127919; Dynamic Click Labels</h3>
+              <span class="panel-badge">element_id Testing</span>
+            </div>
+            <div class="panel-body">
+              <p style="color: #a1a1aa; margin-bottom: 1.5rem;">Test click tracking with dynamic content. The SDK extracts stable element identifiers while preserving original text.</p>
+
+              <div class="grid-3">
+                <!-- Pricing Buttons -->
+                <div>
+                  <h4 style="color: #fff; margin-bottom: 1rem;">💰 Dynamic Prices</h4>
+                  <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <button class="btn btn-primary" data-testid="buy-starter" id="buyStarterBtn">Buy Now - $29/mo</button>
+                    <button class="btn btn-primary" data-testid="buy-pro">Upgrade to Pro $79.00</button>
+                    <button class="btn btn-primary" data-action="purchase">Purchase for $199.99</button>
+                    <button class="btn btn-outline">Add to Cart ($49)</button>
+                    <button class="btn btn-outline">Checkout - Total: $328.99</button>
+                    <button class="btn btn-ghost">Save 20% - Was $99, Now $79</button>
+                  </div>
+                </div>
+
+                <!-- User/Count Buttons -->
+                <div>
+                  <h4 style="color: #fff; margin-bottom: 1rem;">👤 Users & Counts</h4>
+                  <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <button class="btn btn-primary" id="welcomeUserBtn">Welcome, John Doe</button>
+                    <button class="btn btn-primary" data-tracking="invite-team">Invite Sarah's Team (5 members)</button>
+                    <button class="btn btn-outline">View 23 Active Leads</button>
+                    <button class="btn btn-outline">Messages (12 unread)</button>
+                    <button class="btn btn-ghost">Notifications [7 new]</button>
+                    <button class="btn btn-ghost">Following: 1,234 users</button>
+                  </div>
+                </div>
+
+                <!-- Date/Time Buttons -->
+                <div>
+                  <h4 style="color: #fff; margin-bottom: 1rem;">📅 Dates & Times</h4>
+                  <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <button class="btn btn-primary">Report - Jan 15, 2026</button>
+                    <button class="btn btn-primary">Created 2 hours ago</button>
+                    <button class="btn btn-outline">Last sync: 5 minutes ago</button>
+                    <button class="btn btn-outline">Q4 2025 Summary</button>
+                    <button class="btn btn-ghost">FY2026 Budget Review</button>
+                    <button class="btn btn-ghost">Updated 12/25/2025</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid-3" style="margin-top: 1.5rem;">
+                <!-- Order/ID Buttons -->
+                <div>
+                  <h4 style="color: #fff; margin-bottom: 1rem;">🔢 Orders & IDs</h4>
+                  <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <button class="btn btn-primary" data-cy="view-order">View Order #12345</button>
+                    <button class="btn btn-primary">Invoice INV-2026-0042</button>
+                    <button class="btn btn-outline">Ticket #98765 - Open</button>
+                    <button class="btn btn-outline">Case ID: 556677</button>
+                    <button class="btn btn-ghost">Request #REQ-001122</button>
+                  </div>
+                </div>
+
+                <!-- Contact/Email Buttons -->
+                <div>
+                  <h4 style="color: #fff; margin-bottom: 1rem;">📧 Contacts & Emails</h4>
+                  <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <button class="btn btn-primary">Contact john.doe@acme.com</button>
+                    <button class="btn btn-primary">Email support@techflow.io</button>
+                    <button class="btn btn-outline">Call +1-555-123-4567</button>
+                    <button class="btn btn-outline">Assigned to mike@company.co</button>
+                    <button class="btn btn-ghost">Share with team@startup.com</button>
+                  </div>
+                </div>
+
+                <!-- Percentage/Metrics Buttons -->
+                <div>
+                  <h4 style="color: #fff; margin-bottom: 1rem;">📊 Metrics & Versions</h4>
+                  <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                    <button class="btn btn-primary">Conversion Rate: 4.5%</button>
+                    <button class="btn btn-primary">Growth +23% this month</button>
+                    <button class="btn btn-outline">v2.3.1 Release Notes</button>
+                    <button class="btn btn-outline">Version 4.0 Available</button>
+                    <button class="btn btn-ghost">Score: 87/100 points</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Regex Pattern Testing -->
+              <div style="margin-top: 1.5rem;">
+                <h4 style="color: #fff; margin-bottom: 1rem;">🎯 Regex Pattern Testing</h4>
+                <p style="color: #a1a1aa; margin-bottom: 1rem; font-size: 0.85rem;">Test funnel regex matching - e.g., regex <code style="background: #1a1a2e; padding: 2px 6px; border-radius: 4px;">.*Plan Details</code> matches all plan buttons</p>
+
+                <div class="grid-3">
+                  <!-- Plan Details Pattern -->
+                  <div>
+                    <h5 style="color: #00d9ff; margin-bottom: 0.5rem; font-size: 0.9rem;">Pattern: "Plan Details"</h5>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                      <button class="btn btn-primary" data-testid="basic-plan">Basic Plan Details</button>
+                      <button class="btn btn-primary" data-testid="pro-plan">Pro Plan Details</button>
+                      <button class="btn btn-primary" data-testid="enterprise-plan">Enterprise Plan Details</button>
+                      <button class="btn btn-outline" data-testid="starter-plan">Starter Plan Details</button>
+                      <button class="btn btn-outline" data-testid="team-plan">Team Plan Details</button>
+                    </div>
+                  </div>
+
+                  <!-- Add to Cart Pattern -->
+                  <div>
+                    <h5 style="color: #00d9ff; margin-bottom: 0.5rem; font-size: 0.9rem;">Pattern: "Add to Cart"</h5>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                      <button class="btn btn-primary" data-testid="cart-widget">Add Widget to Cart</button>
+                      <button class="btn btn-primary" data-testid="cart-gadget">Add Gadget to Cart</button>
+                      <button class="btn btn-primary" data-testid="cart-service">Add Service to Cart</button>
+                      <button class="btn btn-outline" data-testid="cart-addon">Add Addon to Cart</button>
+                      <button class="btn btn-outline" data-testid="cart-license">Add License to Cart</button>
+                    </div>
+                  </div>
+
+                  <!-- View Report Pattern -->
+                  <div>
+                    <h5 style="color: #00d9ff; margin-bottom: 0.5rem; font-size: 0.9rem;">Pattern: "View Report"</h5>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                      <button class="btn btn-primary" data-testid="report-sales">View Sales Report</button>
+                      <button class="btn btn-primary" data-testid="report-analytics">View Analytics Report</button>
+                      <button class="btn btn-primary" data-testid="report-performance">View Performance Report</button>
+                      <button class="btn btn-outline" data-testid="report-usage">View Usage Report</button>
+                      <button class="btn btn-outline" data-testid="report-billing">View Billing Report</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid-3" style="margin-top: 1rem;">
+                  <!-- Subscribe Pattern -->
+                  <div>
+                    <h5 style="color: #00d9ff; margin-bottom: 0.5rem; font-size: 0.9rem;">Pattern: "Subscribe"</h5>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                      <button class="btn btn-primary" data-testid="sub-monthly">Subscribe Monthly</button>
+                      <button class="btn btn-primary" data-testid="sub-yearly">Subscribe Yearly</button>
+                      <button class="btn btn-outline" data-testid="sub-newsletter">Subscribe to Newsletter</button>
+                      <button class="btn btn-outline" data-testid="sub-updates">Subscribe to Updates</button>
+                    </div>
+                  </div>
+
+                  <!-- Download Pattern -->
+                  <div>
+                    <h5 style="color: #00d9ff; margin-bottom: 0.5rem; font-size: 0.9rem;">Pattern: "Download"</h5>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                      <button class="btn btn-primary" data-testid="dl-pdf">Download PDF</button>
+                      <button class="btn btn-primary" data-testid="dl-csv">Download CSV</button>
+                      <button class="btn btn-outline" data-testid="dl-excel">Download Excel</button>
+                      <button class="btn btn-outline" data-testid="dl-report">Download Report</button>
+                    </div>
+                  </div>
+
+                  <!-- Get Started Pattern -->
+                  <div>
+                    <h5 style="color: #00d9ff; margin-bottom: 0.5rem; font-size: 0.9rem;">Pattern: "Get Started"</h5>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+                      <button class="btn btn-primary" data-testid="start-free">Get Started Free</button>
+                      <button class="btn btn-primary" data-testid="start-trial">Get Started with Trial</button>
+                      <button class="btn btn-outline" data-testid="start-pro">Get Started with Pro</button>
+                      <button class="btn btn-outline" data-testid="start-team">Get Started with Team</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Link examples (for href_pattern testing) -->
+              <div style="margin-top: 1.5rem;">
+                <h4 style="color: #fff; margin-bottom: 1rem;">🔗 Dynamic Links (href_pattern testing)</h4>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                  <a href="/users/12345/profile" class="btn btn-outline">View User Profile</a>
+                  <a href="/orders/abc-123-def-456/details" class="btn btn-outline">Order Details</a>
+                  <a href="/reports/2026/q1/summary" class="btn btn-outline">Q1 Report</a>
+                  <a href="/products/pro-plan-99" class="btn btn-outline">Pro Plan Details</a>
+                  <a href="/invoices/INV-2026-0001" class="btn btn-outline">Download Invoice</a>
+                </div>
+              </div>
+
+              <!-- Console output for element_id -->
+              <div style="margin-top: 1.5rem; background: #0f0f23; border-radius: 8px; padding: 1rem;">
+                <h4 style="color: #00d9ff; margin-bottom: 0.5rem;">📋 Last Click element_id:</h4>
+                <pre id="elementIdOutput" style="color: #00ff88; font-size: 0.85rem; overflow-x: auto; white-space: pre-wrap;">Click any button above to see element_id data...</pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10. Funnel -->
           <div class="test-panel">
             <div class="panel-header">
               <h3>&#128200; Funnel Analytics</h3>
